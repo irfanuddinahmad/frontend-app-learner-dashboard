@@ -46,6 +46,7 @@ export const Dashboard = () => {
                     </h2>
                   )}
                 >
+                  <p>Welcome to your dashboard!</p>
                   <PathwaysPanelSlot pathwaysByCategory={pathways} />
                   <CoursesPanel />
                 </DashboardLayout>
